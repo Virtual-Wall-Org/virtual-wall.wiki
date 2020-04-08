@@ -8,7 +8,7 @@ First we needed a token to allow AWS CodePipeline to access our GitHub account.
 
 ## Configuring our stack
 
-In the virtual-wall-cicd-stack.ts file :
+In the [virtual-wall-cicd-stack](https://github.com/Virtual-Wall-Org/virtual-wall/blob/master/lib/virtual-wall-cicd-stack.ts) file :
 
 We retrieved the token with a lookup to the AWS secret manager :
 ```typescript
