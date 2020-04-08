@@ -1,5 +1,12 @@
 To use GitHub as source for our CI/CD Pipeline in CDK we had to do some configurations.
 
+## Getting a token
+First we needed a token to allow AWS CodePipeline to access our GitHub account.
+* We created the token following the [AWS Guidelines](https://docs.aws.amazon.com/codepipeline/latest/userguide/GitHub-authentication.html)
+* We stored the token using the command `aws secretsmanager create-secret --name 'virtual-wall-secrets/github/token' --secret-string '{"github-token":"<OUR GITHUB TOKEN HERE>"}'`
+
+
+## Configuring our stack
 In the virtual-wall-cicd-stack.ts file we declared our Source Action as :
 ```typescript
 new codepipeline_actions.GitHubSourceAction({
