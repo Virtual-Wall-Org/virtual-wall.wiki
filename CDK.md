@@ -1,13 +1,16 @@
 To create our AWS infrastructure we will use CDK : [https://docs.aws.amazon.com/cdk/latest/guide/home.html](https://docs.aws.amazon.com/cdk/latest/guide/home.html)
 
-First we need to install NPM on our dev machine if not already done.
+# Developpement Guide
+- First we need to install NPM on our dev machine if not already done.
 NPM can be found at [https://nodejs.org/en/](https://nodejs.org/en/)
+- We need aws cli to interact with AWS.
+AWS cli can be found at [https://aws.amazon.com/fr/cli/](https://aws.amazon.com/fr/cli/)
 
-Once NPM is installed, installing CDK is done with :
-`npm install -g aws-cdk`
+Once NPM is installed, retrieve dependancy with :
+`npm install`
 
 And we can check CDK is properly installed with 
-`cdk --version`
+`npm run cdk version`
 
 To get a good understanding of CDK you should do the examples in the CDK Guide [https://docs.aws.amazon.com/cdk/latest/guide/examples.html](https://docs.aws.amazon.com/cdk/latest/guide/examples.html).
 
