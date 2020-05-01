@@ -1,9 +1,9 @@
+# Developpement Guide
 To create our AWS infrastructure we will use CDK : [https://docs.aws.amazon.com/cdk/latest/guide/home.html](https://docs.aws.amazon.com/cdk/latest/guide/home.html)
 
-# Developpement Guide
-- First we need to install NPM on our dev machine if not already done.
+First we need to install NPM on our dev machine if not already done.
 NPM can be found at [https://nodejs.org/en/](https://nodejs.org/en/)
-- We need aws cli to interact with AWS.
+We need aws cli to interact with AWS.
 AWS cli can be found at [https://aws.amazon.com/fr/cli/](https://aws.amazon.com/fr/cli/)
 
 Once NPM is installed, retrieve dependancy with :
