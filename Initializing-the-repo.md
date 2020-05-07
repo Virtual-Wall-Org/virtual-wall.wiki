@@ -9,9 +9,11 @@ If you want to initialize the repo on your computer :
 
 Once initilized you can use :
 * `npm run build`to generate the compiled JS
-* `cdk synth` to see the CloudFormation template for the stacks
-* `cdk diff` to see difference between the existing Stack in cloud formation and your local definition
-* `cdk deploy` to update/create the stack in CloudFormation
-* `cdk destroy` to destroy the stack in CloudFormation
+* `npm run cdk synth` to see the CloudFormation template for the stacks
+* `npm run cdk diff` to see difference between the existing Stack in cloud formation and your local definition
+* `npm run cdk deploy` to update/create the stack in CloudFormation
+* `npm run cdk destroy` to destroy the stack in CloudFormation
 
-Don't forget that the CI/CD Stack needs a GitHub token (see [Using GitHub as Code Source](https://github.com/Virtual-Wall-Org/virtual-wall/wiki/CDK---Using-a-GitHub-repo-as-Code-Source)
+Don't forget that the CI/CD Stack needs a GitHub token (see [Using GitHub as Code Source](https://github.com/Virtual-Wall-Org/virtual-wall/wiki/CDK---Using-a-GitHub-repo-as-Code-Source) )
+
+You might also want to check [how to deploy your dev stack](https://github.com/Virtual-Wall-Org/virtual-wall/wiki/Deploy-Dev-Stack).
